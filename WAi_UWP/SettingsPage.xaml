@@ -1,0 +1,51 @@
+﻿<Page
+    x:Class="WAi_UWP.SettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:WAi_UWP"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <ScrollViewer>
+        <StackPanel Padding="20">
+            <TextBlock Text="Настройки" FontSize="24" FontWeight="Bold" Margin="0,0,0,20"/>
+
+            <!-- Загрузки -->
+            <TextBlock Text="Загрузки" FontSize="18" FontWeight="Bold" Margin="0,10,0,5"/>
+            <ToggleSwitch x:Name="AskDownloadLocationToggle" Header="Спрашивать место сохранения" Toggled="AskDownloadLocationToggle_Toggled"/>
+            <Button Content="Выбрать папку для загрузок" Click="ChooseFolderButton_Click" Margin="0,5,0,10"/>
+
+            <!-- Конфиденциальность -->
+            <TextBlock Text="Конфиденциальность" FontSize="18" FontWeight="Bold" Margin="0,10,0,5"/>
+            <ToggleSwitch x:Name="DoNotTrackToggle" Header="Отправлять Do Not Track" Toggled="DoNotTrackToggle_Toggled"/>
+            <ToggleSwitch x:Name="SaveCookiesToggle" Header="Сохранять cookies" Toggled="SaveCookiesToggle_Toggled"/>
+
+            <!-- Тема и внешний вид -->
+            <TextBlock Text="Тема" FontSize="18" FontWeight="Bold" Margin="0,10,0,5"/>
+            <ComboBox x:Name="ThemeComboBox" Header="Тема приложения" SelectionChanged="ThemeComboBox_SelectionChanged">
+                <ComboBoxItem Content="Системная" Tag="System"/>
+                <ComboBoxItem Content="Светлая" Tag="Light"/>
+                <ComboBoxItem Content="Тёмная" Tag="Dark"/>
+            </ComboBox>
+            <ToggleSwitch x:Name="ForceDarkModeToggle" Header="Принудительная тёмная тема для сайтов" Toggled="ForceDarkModeToggle_Toggled"/>
+
+            <!-- Поиск -->
+            <TextBlock Text="Поиск" FontSize="18" FontWeight="Bold" Margin="0,10,0,5"/>
+            <ComboBox x:Name="SearchEngineComboBox" Header="Поисковая система" SelectionChanged="SearchEngineComboBox_SelectionChanged">
+                <ComboBoxItem Content="Google" Tag="Google"/>
+                <ComboBoxItem Content="Yandex" Tag="Yandex"/>
+                <ComboBoxItem Content="Bing" Tag="Bing"/>
+            </ComboBox>
+
+            <!-- Безопасность -->
+            <TextBlock Text="Безопасность" FontSize="18" FontWeight="Bold" Margin="0,10,0,5"/>
+            <ToggleSwitch x:Name="OfferSavePasswordsToggle" Header="Предлагать сохранение паролей" Toggled="OfferSavePasswordsToggle_Toggled"/>
+
+            <!-- Тип страницы -->
+            <TextBlock Text="Тип страницы" FontSize="18" FontWeight="Bold" Margin="0,10,0,5"/>
+            <ComboBox x:Name="PageTypeComboBox" Header="Версия сайта" SelectionChanged="PageTypeComboBox_SelectionChanged">
+                <ComboBoxItem Content="Для ПК" Tag="Desktop"/>
+                <ComboBoxItem Content="Мобильная" Tag="Mobile"/>
+            </ComboBox>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

@@ -1,0 +1,20 @@
+﻿<Page
+    x:Class="WAi_UWP.AboutPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:WAi_UWP"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <ScrollViewer>
+        <StackPanel Padding="20" HorizontalAlignment="Center">
+            <Button Content="Standard XAML button" Click="Button_Click" />
+            <TextBlock Text="OneBrowser" FontSize="28" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,10"/>
+            <TextBlock Text="Версия 1.0.6.0, build 10020-18092025-1" FontSize="16" HorizontalAlignment="Center" Margin="0,0,0,20" Height="18" Width="331"/>
+            <TextBlock Text="(C) Ochkin Artyom, 2025" FontSize="14" HorizontalAlignment="Center" Margin="0,0,0,30"/>
+            <HyperlinkButton x:Name="GitHubLink" Content="github.com/ArtemITUser" NavigateUri="https://github.com/ArtemITUser" HorizontalAlignment="Center" FontSize="16"/>
+        </StackPanel>
+    </ScrollViewer>
+</Page>
